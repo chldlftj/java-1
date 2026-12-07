@@ -6,4 +6,7 @@ public class Account {
         this.accountNumber = accountNumber;
         this.balance = balance;
     }
+    public void deposit(int amount) {
+        balance += amount;
+    }
 }
