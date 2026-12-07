@@ -16,4 +16,11 @@ public class Account {
         } else {
         }
     }
+    public String getAccountNumber() {
+        return  accountNumber;
+    }
+
+    public int getBalance() {
+        return  balance;
+    }
 }

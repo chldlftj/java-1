@@ -8,4 +8,9 @@ public class Customer {
         this.name = name;
         this.account = account;
     }
+    public void showAccountInfo() {
+        System.out.println("고객 이름: " + name);
+        System.out.println("계좌번호: " + account.getAccountNumber());
+        System.out.println("고객 이름: " + account.getBalance() + "원");
+    }
 }
