@@ -6,14 +6,15 @@ public class Account {
         this.accountNumber = accountNumber;
         this.balance = balance;
     }
-    public void withdraw(int amount) {
+    public void deposit(int amount) {
         balance += amount;
     }
-    public void deposit(int amount) {
+    public void withdraw(int amount) {
         if (balance >= amount) {
             balance -= amount;
             System.out.println("출금 완료");
         } else {
+            System.out.println("잔액이 부족합니다.");
         }
     }
     public String getAccountNumber() {
