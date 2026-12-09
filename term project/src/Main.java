@@ -21,7 +21,6 @@ public class Main {
                 System.out.print("입금할 금액: ");
                 int amount = scanner.nextInt();
                 account.deposit(amount);
-                System.out.println("입금 완료");
 
             } else if (choice == 2) {
                 System.out.print("출금할 금액: ");

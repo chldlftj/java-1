@@ -7,7 +7,12 @@ public class Account {
         this.balance = balance;
     }
     public void deposit(int amount) {
-        balance += amount;
+        if (amount <= 0) {
+            System.out.println("올바른 금액을 입려주새요.");
+        } else {
+            balance += amount;
+            System.out.println("입금 완료");
+        }
     }
     public void withdraw(int amount) {
         if (balance >= amount) {
