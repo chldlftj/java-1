@@ -20,5 +20,7 @@ public class Customer {
         System.out.println("고객 이름: " + getName());
         System.out.println("입금 횟수: " + account.getDepositCount() + "회");
         System.out.println("출금 횟수: " + account.getWithdrawCount() + "회");
+        System.out.println("총 입금 금액: " + account.getTotalDeposit() + "원");
+        System.out.println("총 출금 금액: " + account.getTotalWithdraw() + "원");
     }
 }
