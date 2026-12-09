@@ -15,7 +15,9 @@ public class Account {
         }
     }
     public void withdraw(int amount) {
-        if (balance >= amount) {
+        if (amount <= 0) {
+            System.out.println("올바른 금액을 입력주세요.");
+        } else if (balance >= amount) {
             balance -= amount;
             System.out.println("출금 완료");
         } else {
