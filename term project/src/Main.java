@@ -26,6 +26,9 @@ public class Main {
                 customer.showAccountInfo();
 
             } else if (choice == 4) {
+                customer.showTransactionInfo();
+
+            } else if (choice == 5) {
                 System.out.println("프로그램을 종료합니다.");
                 break;
 
@@ -41,7 +44,8 @@ public class Main {
         System.out.println("1. 입금");
         System.out.println("2. 출금");
         System.out.println("3. 계좌 조회");
-        System.out.println("4. 종료");
+        System.out.println("4. 거래 통계");
+        System.out.println("5. 종료");
         System.out.print("메뉴 선택:");
     }
 
