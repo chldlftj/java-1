@@ -4,6 +4,7 @@ public class Account {
     private int depositCount;
     private int withdrawCount;
     private int totalDeposit;
+    private int totalWithdraw;
 
     public Account(String accountNumber, int balance) {
         this.accountNumber = accountNumber;
@@ -11,6 +12,7 @@ public class Account {
         this.depositCount = 0;
         this.withdrawCount = 0;
         this.totalDeposit = 0;
+        this.totalWithdraw = 0;
     }
     public void deposit(int amount) {
         if (amount <= 0) {
@@ -29,6 +31,7 @@ public class Account {
         } else if (balance >= amount) {
             balance -= amount;
             withdrawCount++;
+            totalWithdraw += amount;
             System.out.println("출금 완료");
             System.out.println("현재 잔액: " + balance + "원");
         } else {
@@ -53,5 +56,9 @@ public class Account {
 
     public int getTotalDeposit() {
         return totalDeposit;
+    }
+
+    public int getTotalWithdraw() {
+        return totalWithdraw;
     }
 }
