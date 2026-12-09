@@ -8,12 +8,7 @@ public class Main {
         Customer customer = new Customer("최일서", account);
 
         while (true) {
-            System.out.println("---은행 계좌 관리 프로그램---");
-            System.out.println("1. 입금");
-            System.out.println("2. 출금");
-            System.out.println("3. 계좌 조회");
-            System.out.println("4. 종료");
-            System.out.print("메뉴 선택:");
+            showMenu();
 
             int choice = scanner.nextInt();
 
@@ -41,4 +36,13 @@ public class Main {
 
         scanner.close();
     }
+    public  static void showMenu() {
+        System.out.println("---은행 계좌 관리 프로그램---");
+        System.out.println("1. 입금");
+        System.out.println("2. 출금");
+        System.out.println("3. 계좌 조회");
+        System.out.println("4. 종료");
+        System.out.print("메뉴 선택:");
+    }
+
 }
