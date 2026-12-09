@@ -17,6 +17,7 @@ public class Account {
             balance += amount;
             depositCount++;
             System.out.println("입금 완료");
+            System.out.println("현재 잔액: " + balance + "원");
         }
     }
     public void withdraw(int amount) {
@@ -26,6 +27,7 @@ public class Account {
             balance -= amount;
             withdrawCount++;
             System.out.println("출금 완료");
+            System.out.println("현재 잔액: " + balance + "원");
         } else {
             System.out.println("잔액이 부족합니다.");
         }
